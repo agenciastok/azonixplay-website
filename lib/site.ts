@@ -54,6 +54,7 @@ export type PlatformId =
   | "firestick";
 
 export const platformHrefs: Partial<Record<PlatformId, string>> = {
+  android: "https://play.google.com/store/apps/details?id=com.slimplay.app&hl=pt_BR",
   chromecast: "/chromecast",
   firestick: "/firestick",
 };

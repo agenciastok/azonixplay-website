@@ -26,7 +26,9 @@ export function Platforms() {
           {t.platforms.items.map((item) => {
             const href = platformHrefs[item.id];
             const linked = item.status !== "review" && href;
-            const action = item.status === "use" ? t.platforms.use : t.platforms.install;
+            const external = Boolean(href?.startsWith("http"));
+            const action =
+              item.status === "use" ? t.platforms.use : item.status === "available" ? t.platforms.available : t.platforms.install;
             const className = cn(
               "flex h-full flex-col items-center rounded-2xl border border-white/10 bg-card px-3 py-5 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.04)]",
               linked
@@ -54,7 +56,11 @@ export function Platforms() {
 
             return (
               <li key={item.id}>
-                {linked ? (
+                {linked && external ? (
+                  <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
+                    {body}
+                  </a>
+                ) : linked ? (
                   <Link href={href} className={className}>
                     {body}
                   </Link>

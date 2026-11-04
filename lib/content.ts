@@ -72,10 +72,11 @@ export type Dictionary = {
     review: string;
     use: string;
     install: string;
+    available: string;
     items: Array<{
       id: PlatformId;
       name: string;
-      status: "review" | "use" | "install";
+      status: "review" | "use" | "install" | "available";
     }>;
   };
   footer: {
@@ -485,8 +486,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
       review: "em análise",
       use: "como usar",
       install: "como instalar",
+      available: "disponível",
       items: [
-        { id: "android", name: "Android (celular e TV)", status: "review" },
+        { id: "android", name: "Android (celular e TV)", status: "available" },
         { id: "windows", name: "Windows (PC)", status: "review" },
         { id: "xbox", name: "Xbox", status: "review" },
         { id: "samsung", name: "Samsung (Tizen)", status: "review" },
@@ -1150,8 +1152,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
       review: "under review",
       use: "how to use",
       install: "how to install",
+      available: "available",
       items: [
-        { id: "android", name: "Android (phone and TV)", status: "review" },
+        { id: "android", name: "Android (phone and TV)", status: "available" },
         { id: "windows", name: "Windows (PC)", status: "review" },
         { id: "xbox", name: "Xbox", status: "review" },
         { id: "samsung", name: "Samsung (Tizen)", status: "review" },
