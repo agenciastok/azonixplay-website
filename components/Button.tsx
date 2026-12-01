@@ -9,7 +9,7 @@ const sizes = {
 
 const variants = {
   primary:
-    "bg-accent text-white shadow-[0_10px_30px_rgba(229,9,20,0.35)] hover:bg-accent-bright",
+    "bg-accent text-white shadow-[0_10px_30px_rgba(31,154,40,0.35)] hover:bg-accent-bright",
   secondary:
     "border border-white/75 bg-transparent text-white hover:border-accent-bright hover:bg-white/[0.04]",
 } as const;

@@ -249,7 +249,7 @@ export function UploadPlaylist() {
                   setConfirmPin("");
                 }
               }}
-              className="h-4 w-4 accent-[#e50914]"
+              className="h-4 w-4 accent-[#1f9a28]"
             />
             {copy.protect}
           </label>
@@ -299,7 +299,7 @@ export function UploadPlaylist() {
           <button
             type="submit"
             disabled={saving || !token}
-            className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-accent px-6 py-3 text-[13px] font-semibold uppercase tracking-[0.14em] text-white shadow-[0_10px_30px_rgba(229,9,20,0.35)] transition-colors hover:bg-accent-bright disabled:cursor-not-allowed disabled:opacity-60"
+            className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-accent px-6 py-3 text-[13px] font-semibold uppercase tracking-[0.14em] text-white shadow-[0_10px_30px_rgba(31,154,40,0.35)] transition-colors hover:bg-accent-bright disabled:cursor-not-allowed disabled:opacity-60"
           >
             {saving ? copy.saving : copy.submit}
           </button>

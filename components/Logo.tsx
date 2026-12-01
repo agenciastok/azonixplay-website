@@ -4,13 +4,13 @@ type LogoProps = {
   className?: string;
 };
 
-export function Logo({ className = "h-12 w-12" }: LogoProps) {
+export function Logo({ className = "h-10 w-auto" }: LogoProps) {
   return (
     <img
-      src="/brand/slimplay-mark.png"
-      alt="Slim Play"
-      width={1000}
-      height={1000}
+      src="/brand/azonix-play.png"
+      alt="Azonix Play"
+      width={549}
+      height={146}
       className={cn("object-contain", className)}
     />
   );

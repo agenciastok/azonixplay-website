@@ -228,7 +228,7 @@ async function asaas(gateway: Gateway, path: string, init: RequestInit = {}) {
 async function pixCustomer(gateway: Gateway) {
   if (!gateway.document) return "";
   const profile = {
-    name: "Slim Play",
+    name: "Azonix Play",
     cpfCnpj: gateway.document,
     notificationDisabled: true,
     externalReference: "slimplay-pix",
@@ -458,7 +458,7 @@ Deno.serve(async (request) => {
         billingType: "PIX",
         value: Number((amount / 100).toFixed(2)),
         dueDate: dueDate(),
-        description: `Creditos Slim Play — ${credits}`,
+        description: `Creditos Azonix Play — ${credits}`,
         externalReference: paymentId,
       }),
     });

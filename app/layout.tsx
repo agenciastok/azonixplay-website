@@ -12,22 +12,22 @@ const outfit = Outfit({
 });
 
 const description =
-  "O Slim Play é apenas um reprodutor de mídia. Não fornecemos, hospedamos ou vendemos conteúdos nem playlists de canais.";
+  "O Azonix Play é apenas um reprodutor de mídia. Não fornecemos, hospedamos ou vendemos conteúdos nem playlists de canais.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://slimplay.app"),
   title: {
-    default: "Slim Play — A sua lista, em reprodução",
-    template: "%s · Slim Play",
+    default: "Azonix Play — A sua lista, em reprodução",
+    template: "%s · Azonix Play",
   },
   description,
-  applicationName: "Slim Play",
+  applicationName: "Azonix Play",
   openGraph: {
-    title: "Slim Play — A sua lista, em reprodução",
+    title: "Azonix Play — A sua lista, em reprodução",
     description,
     locale: "pt_BR",
     type: "website",
-    siteName: "Slim Play",
+    siteName: "Azonix Play",
   },
 };
 

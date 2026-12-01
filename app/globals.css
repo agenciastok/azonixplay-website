@@ -5,8 +5,8 @@
   --color-ink: #161616;
   --color-card: #161616;
   --color-card-alt: #161616;
-  --color-accent: #e50914;
-  --color-accent-bright: #ff1e27;
+  --color-accent: #1f9a28;
+  --color-accent-bright: #3ce63f;
   --color-muted: #a1a1aa;
   --color-soft: #e4e4e7;
 }
@@ -37,7 +37,7 @@ body {
 }
 
 ::selection {
-  background: #e50914;
+  background: #1f9a28;
   color: #fff;
 }
 

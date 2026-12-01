@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Revendedor",
-  description: "Painel de créditos para ativar a licença do Slim Play em um dispositivo por um ano.",
+  description: "Painel de créditos para ativar a licença do Azonix Play em um dispositivo por um ano.",
 };
 
 export default async function RevendedorPage() {

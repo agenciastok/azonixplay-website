@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Slim Play",
+  name: "Azonix Play",
   email: "contato@slimplay.app",
   telegramUrl: "https://t.me/slimplayapp",
   year: 2026,

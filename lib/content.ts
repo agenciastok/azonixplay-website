@@ -336,14 +336,14 @@ export const dictionaries: Record<Locale, Dictionary> = {
       closeMenu: "Fechar menu",
       language: "Selecionar idioma",
       email: "Enviar e-mail para o suporte",
-      telegram: "Abrir o Telegram do Slim Play",
+      telegram: "Abrir o Telegram do Azonix Play",
       mainNav: "Principal",
     },
     navCta: "Ativar agora",
     hero: {
       title: "A sua lista, em reprodução.",
       subtitle:
-        "O Slim Play é apenas um reprodutor de mídia. Não fornecemos, hospedamos ou vendemos conteúdos nem playlists de canais.",
+        "O Azonix Play é apenas um reprodutor de mídia. Não fornecemos, hospedamos ou vendemos conteúdos nem playlists de canais.",
       primary: "Ativar seu app",
       secondary: "Upload de lista",
     },
@@ -370,7 +370,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       badge: "• RECURSOS",
       title: "Feito pra ser rápido de abrir e fácil de usar",
       subtitle:
-        "Cada tela do SLIM PLAY foi pensada pra sumir do caminho — você entra, encontra o que quer assistir e pronto.",
+        "Cada tela do AZONIX PLAY foi pensada pra sumir do caminho — você entra, encontra o que quer assistir e pronto.",
       items: [
         {
           id: "live",
@@ -410,19 +410,19 @@ export const dictionaries: Record<Locale, Dictionary> = {
       items: [
         {
           id: "content",
-          question: "O SLIM PLAY fornece canais, filmes ou listas de conteúdo?",
+          question: "O AZONIX PLAY fornece canais, filmes ou listas de conteúdo?",
           answer:
-            "Não. O SLIM PLAY é exclusivamente um reprodutor de mídia neutro. Não hospedamos, vendemos, fornecemos ou distribuímos nenhum tipo de conteúdo, canal ou lista. O usuário é 100% responsável por adicionar sua própria playlist.",
+            "Não. O AZONIX PLAY é exclusivamente um reprodutor de mídia neutro. Não hospedamos, vendemos, fornecemos ou distribuímos nenhum tipo de conteúdo, canal ou lista. O usuário é 100% responsável por adicionar sua própria playlist.",
         },
         {
           id: "login",
           question: "Como eu entro no app?",
           answer:
-            "Ao abrir o SLIM PLAY no seu dispositivo, será exibido o endereço MAC da sua TV ou aparelho. Basta acessar a aba \"Ativação\" ou \"Upload de Lista\" no nosso site, digitar o seu MAC e vincular a sua M3U ou credenciais Xtream.",
+            "Ao abrir o AZONIX PLAY no seu dispositivo, será exibido o endereço MAC da sua TV ou aparelho. Basta acessar a aba \"Ativação\" ou \"Upload de Lista\" no nosso site, digitar o seu MAC e vincular a sua M3U ou credenciais Xtream.",
         },
         {
           id: "devices",
-          question: "Em quais dispositivos o SLIM PLAY funciona?",
+          question: "Em quais dispositivos o AZONIX PLAY funciona?",
           answer:
             "O aplicativo é compatível com dispositivos Android (Smart TVs, TV Boxes, Fire TV Stick, Celulares e Tablets). Em breve também estará disponível para Smart TVs Samsung (Tizen) e LG (webOS).",
         },
@@ -430,11 +430,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
           id: "playlist",
           question: "Posso usar minha própria lista M3U ou Xtream?",
           answer:
-            "Sim! O SLIM PLAY suporta tanto URLs M3U quanto dados de conexão via Xtream API (usuário, senha e URL do servidor).",
+            "Sim! O AZONIX PLAY suporta tanto URLs M3U quanto dados de conexão via Xtream API (usuário, senha e URL do servidor).",
         },
         {
           id: "reseller",
-          question: "O SLIM PLAY tem sistema de revenda?",
+          question: "O AZONIX PLAY tem sistema de revenda?",
           answer:
             "Sim. Oferecemos um painel de parceiros/revendedores com sistema de créditos para gestão e ativação facilitada de dispositivos de terceiros.",
         },
@@ -446,11 +446,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
       confirm: "Entendi, continuar",
       close: "Fechar aviso",
       summary:
-        "Resumindo: o SLIM PLAY é como um aparelho de som. Ele toca a música — mas quem escolhe e fornece a música é você.",
+        "Resumindo: o AZONIX PLAY é como um aparelho de som. Ele toca a música — mas quem escolhe e fornece a música é você.",
       blocks: [
         {
           id: "is",
-          title: "O que o SLIM PLAY é",
+          title: "O que o AZONIX PLAY é",
           items: [
             "**Um player.** Um aplicativo que reproduz a lista que **você já tem**.",
             "Funciona em Android, TV Box, celular, computador e nas TVs LG, Roku e Samsung.",
@@ -460,7 +460,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
         {
           id: "isNot",
-          title: "O que o SLIM PLAY NÃO é",
+          title: "O que o AZONIX PLAY NÃO é",
           items: [
             "**Não fornecemos lista de canais**, filmes, séries ou qualquer conteúdo.",
             "**Não vendemos assinatura de servidor** nem acesso a programação.",
@@ -473,9 +473,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
           title: "Como funciona na prática",
           items: [
             "Você já tem uma lista (M3U ou Xtream) com **o seu fornecedor**.",
-            "Instala o SLIM PLAY no seu aparelho.",
+            "Instala o AZONIX PLAY no seu aparelho.",
             "Informa os dados da **sua** lista dentro do app.",
-            "Pronto: o conteúdo que aparece é o do seu fornecedor, organizado pelo SLIM PLAY.",
+            "Pronto: o conteúdo que aparece é o do seu fornecedor, organizado pelo AZONIX PLAY.",
           ],
         },
       ],
@@ -506,7 +506,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       linksTitle: "Links rápidos",
       contactTitle: "Contato",
       legal:
-        "Slim Play © 2026. Todos os direitos reservados. O aplicativo é apenas um player de mídia e não contém nenhum conteúdo multimídia pré-carregado.",
+        "Azonix Play © 2026. Todos os direitos reservados. O aplicativo é apenas um player de mídia e não contém nenhum conteúdo multimídia pré-carregado.",
     },
     cookieNotice: {
       text: "Usamos apenas armazenamento necessário para o idioma, a sessão e lembrar que você viu este aviso. Não há cookie de anúncio nem de análise.",
@@ -521,7 +521,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         lead: "A ativação anual custa R$ 12,00 e libera o player por 1 ano. O pagamento é só por Pix, com o MAC do dispositivo. Nenhum conteúdo ou playlist vem incluso.",
         points: [
           "Informe somente o MAC exibido no aplicativo.",
-          "O Pix de R$ 12,00 libera o Slim Play por 1 ano.",
+          "O Pix de R$ 12,00 libera o Azonix Play por 1 ano.",
           "A licença não inclui canais, filmes ou séries.",
         ],
         action: { href: "/upload", label: "Upload de lista" },
@@ -529,7 +529,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       upload: {
         kicker: "Upload de Lista",
         title: "Envie a sua lista",
-        lead: "O Slim Play reproduz a lista que você adicionar. Não hospedamos, não vendemos e não fornecemos playlists de canais.",
+        lead: "O Azonix Play reproduz a lista que você adicionar. Não hospedamos, não vendemos e não fornecemos playlists de canais.",
         points: [
           "Use somente listas que você tem direito de reproduzir.",
           "O player não traz mídia pré-carregada.",
@@ -540,7 +540,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       reseller: {
         kicker: "Revendedor",
         title: "Licença para revenda",
-        lead: "Esta área é para quem distribui a licença do Slim Play. A revenda é do aplicativo, nunca de conteúdos ou playlists.",
+        lead: "Esta área é para quem distribui a licença do Azonix Play. A revenda é do aplicativo, nunca de conteúdos ou playlists.",
         points: [
           "Cada código ativa o player em um dispositivo.",
           "O material comercial deve manter o aviso de player neutro.",
@@ -550,14 +550,14 @@ export const dictionaries: Record<Locale, Dictionary> = {
       terms: {
         kicker: "Termos de Uso",
         title: "Termos de Uso",
-        lead: "Estes termos regem o site e o aplicativo Slim Play. O Slim Play é um reprodutor de mídia. Não é um serviço de canais, filmes ou playlists.",
+        lead: "Estes termos regem o site e o aplicativo Azonix Play. O Azonix Play é um reprodutor de mídia. Não é um serviço de canais, filmes ou playlists.",
         updated: "Vigência: 26 de outubro de 2026.",
         points: [],
         sections: [
           {
             title: "O serviço",
             paragraphs: [
-              "O Slim Play reproduz listas e arquivos que você mesmo adiciona, em formatos como M3U ou Xtream.",
+              "O Azonix Play reproduz listas e arquivos que você mesmo adiciona, em formatos como M3U ou Xtream.",
               "O site apresenta o player, a ativação da licença, o envio da sua lista e o painel de revenda da licença.",
             ],
           },
@@ -595,7 +595,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
             paragraphs: [
               "Envie somente listas e endereços que você tem direito de reproduzir.",
               "Endereços M3U e credenciais Xtream ficam guardados para o player abrir a lista que você cadastrou. Na área logada, você pode editar ou excluir as suas listas.",
-              "O Slim Play não controla servidores de terceiros. Se um endereço deixar de funcionar, o suporte cobre o player, não o conteúdo do fornecedor.",
+              "O Azonix Play não controla servidores de terceiros. Se um endereço deixar de funcionar, o suporte cobre o player, não o conteúdo do fornecedor.",
             ],
           },
           {
@@ -603,14 +603,14 @@ export const dictionaries: Record<Locale, Dictionary> = {
             paragraphs: [
               "O painel de revendedor distribui licenças do aplicativo, nunca conteúdos ou playlists.",
               "Cada crédito ativa um MAC por 1 ano. A conta começa sem créditos.",
-              "O material comercial deve deixar claro que o Slim Play é um player neutro, sem catálogo incluso.",
+              "O material comercial deve deixar claro que o Azonix Play é um player neutro, sem catálogo incluso.",
               "O revendedor responde pelos dados que cadastrar e pelo uso da própria conta.",
             ],
           },
           {
             title: "Uso aceitável",
             paragraphs: [
-              "É vedado atacar o serviço, burlar a licença ou apresentar o Slim Play como fornecedor de conteúdo.",
+              "É vedado atacar o serviço, burlar a licença ou apresentar o Azonix Play como fornecedor de conteúdo.",
               "A licença ou a conta de revendedor pode ser encerrada em caso de uso abusivo do aplicativo ou destes termos.",
               "Um aviso sobre uso indevido do aplicativo pode ser enviado ao e-mail de suporte. Não tratamos o catálogo de terceiros como se fosse nosso.",
             ],
@@ -619,7 +619,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
             title: "Responsabilidade, lei e contato",
             paragraphs: [
               "O player reproduz o que você adicionar. Não garantimos disponibilidade, qualidade ou legalidade de listas e servidores de terceiros.",
-              "Na medida permitida pela lei brasileira, a responsabilidade do Slim Play limita-se à licença do aplicativo.",
+              "Na medida permitida pela lei brasileira, a responsabilidade do Azonix Play limita-se à licença do aplicativo.",
               "Estes termos seguem as leis do Brasil. Dúvidas e pedidos vão para contato@slimplay.app. A data no topo indica a versão vigente.",
             ],
           },
@@ -628,7 +628,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       privacy: {
         kicker: "Privacidade",
         title: "Política de Privacidade",
-        lead: "Esta política explica quais dados o site trata, para quê e quais são os seus direitos. O controlador é o responsável pelo Slim Play, contatado pelo e-mail de suporte.",
+        lead: "Esta política explica quais dados o site trata, para quê e quais são os seus direitos. O controlador é o responsável pelo Azonix Play, contatado pelo e-mail de suporte.",
         updated: "Vigência: 26 de outubro de 2026.",
         points: [],
         sections: [
@@ -637,7 +637,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
             paragraphs: [
               "Idioma e o registro de que você viu os avisos deste navegador ficam só neste aparelho.",
               "Para gerenciar listas, guardamos o MAC, a chave do dispositivo usada no login e os dados da lista que você enviar: nome, endereço M3U ou código, e, no Xtream, servidor, usuário e senha. Isso serve para o player abrir a sua lista.",
-              "Na ativação, o nome, o e-mail, o CPF e o MAC seguem para o gateway emitir a cobrança e ligar a licença ao aparelho. O Slim Play não guarda o CPF. Guardamos o registro do pagamento: MAC, plano, valor, forma (Pix), status e identificadores do gateway.",
+              "Na ativação, o nome, o e-mail, o CPF e o MAC seguem para o gateway emitir a cobrança e ligar a licença ao aparelho. O Azonix Play não guarda o CPF. Guardamos o registro do pagamento: MAC, plano, valor, forma (Pix), status e identificadores do gateway.",
               "No cadastro de revendedor, guardamos nome, e-mail, telefone e a senha apenas como hash, além dos créditos e dos MAC que essa conta ativar.",
               "Mensagens do formulário de contato e do e-mail de suporte guardam o nome, o e-mail e o texto, e são usadas para responder o seu pedido.",
             ],
@@ -690,7 +690,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
             title: "O que fica neste navegador",
             paragraphs: [
               "O idioma escolhido fica na memória local deste aparelho, na chave slimplay-locale, até você limpar os dados do navegador.",
-              "O aviso de que o Slim Play é um player neutro e a ciência desta política também ficam na memória local, para não serem exibidos de novo.",
+              "O aviso de que o Azonix Play é um player neutro e a ciência desta política também ficam na memória local, para não serem exibidos de novo.",
               "Depois do login de listas, um cookie chamado slimplay-device guarda a sessão por 12 horas. Ele é httpOnly: o JavaScript da página não lê esse valor.",
               "Depois do login de revendedor, o cookie slimplay-reseller guarda a sessão por 12 horas, também httpOnly.",
             ],
@@ -715,20 +715,20 @@ export const dictionaries: Record<Locale, Dictionary> = {
       chromecast: {
         kicker: "Chromecast",
         title: "Como usar no Chromecast",
-        lead: "O Slim Play reproduz a lista que você já tem. No Chromecast, o uso parte do aparelho em que o aplicativo está instalado.",
+        lead: "O Azonix Play reproduz a lista que você já tem. No Chromecast, o uso parte do aparelho em que o aplicativo está instalado.",
         points: [
           "A lista continua sendo a sua, em M3U ou Xtream.",
           "O aplicativo não fornece canais, filmes nem acesso a servidor.",
-          "O suporte do Slim Play cobre o player, não o conteúdo do seu fornecedor.",
+          "O suporte do Azonix Play cobre o player, não o conteúdo do seu fornecedor.",
         ],
         action: { href: "/ativacao", label: "Ativar seu app" },
       },
       firestick: {
         kicker: "Fire TV",
         title: "Como instalar no Fire TV",
-        lead: "O Fire TV Stick roda Android e pode receber o Slim Play. A instalação libera o player, não uma lista de conteúdo.",
+        lead: "O Fire TV Stick roda Android e pode receber o Azonix Play. A instalação libera o player, não uma lista de conteúdo.",
         points: [
-          "Instale o Slim Play no Fire TV Stick.",
+          "Instale o Azonix Play no Fire TV Stick.",
           "Ative com o MAC do aparelho, na página de ativação.",
           "Envie a sua própria lista. Nada vem pré-carregado.",
         ],
@@ -739,7 +739,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       title: "Carregar playlist",
       subtitle: "Escolha como deseja carregar sua lista de reprodução no aplicativo",
       disclaimer:
-        "O Slim Play só reproduz a lista que você enviar. Não hospedamos, não vendemos e não fornecemos playlists.",
+        "O Azonix Play só reproduz a lista que você enviar. Não hospedamos, não vendemos e não fornecemos playlists.",
       tabs: { code: "Código", url: "URL", file: "File", xtream: "Conta Xtream" },
       mac: "Digite seu MAC Address",
       macPlaceholder: "AA:BB:CC:DD:EE:FF",
@@ -842,7 +842,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       historyTitle: "Histórico de compras",
       emptyHistory: "Nenhum pagamento encontrado para este MAC.",
       supportTitle: "Precisa de suporte com a ativação do MAC?",
-      supportLead: "Fale diretamente com a equipe Slim Play pelo Telegram.",
+      supportLead: "Fale diretamente com a equipe Azonix Play pelo Telegram.",
       attention: "A ativação libera somente o aplicativo e não inclui conteúdo. Suporte para canais, filmes e séries deve ser feito diretamente com o seu fornecedor.",
       statuses: { pending: "Pendente", paid: "Pago", refunded: "Estornado", cancelled: "Cancelado" },
       voucherOption: "Ativação por voucher",
@@ -957,8 +957,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     contact: {
       kicker: "Contato",
-      title: "Fale com o Slim Play",
-      lead: "Dúvidas sobre a licença, o aplicativo ou a conta. O Slim Play não dá suporte a listas, canais ou conteúdo de terceiros.",
+      title: "Fale com o Azonix Play",
+      lead: "Dúvidas sobre a licença, o aplicativo ou a conta. O Azonix Play não dá suporte a listas, canais ou conteúdo de terceiros.",
       emailLabel: "E-mail",
       telegramLabel: "Telegram",
       telegramText: "Abrir conversa",
@@ -982,7 +982,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     notFound: {
       title: "Página não encontrada",
-      text: "Esse endereço não faz parte do site do Slim Play.",
+      text: "Esse endereço não faz parte do site do Azonix Play.",
       action: "Voltar para a home",
     },
   },
@@ -1002,14 +1002,14 @@ export const dictionaries: Record<Locale, Dictionary> = {
       closeMenu: "Close menu",
       language: "Choose language",
       email: "Email support",
-      telegram: "Open Slim Play on Telegram",
+      telegram: "Open Azonix Play on Telegram",
       mainNav: "Primary",
     },
     navCta: "Activate now",
     hero: {
       title: "Your list, playing.",
       subtitle:
-        "Slim Play is a neutral media player. We do not provide, host, or sell content or channel playlists.",
+        "Azonix Play is a neutral media player. We do not provide, host, or sell content or channel playlists.",
       primary: "Activate your app",
       secondary: "Upload list",
     },
@@ -1036,7 +1036,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       badge: "• FEATURES",
       title: "Built to open fast and stay easy to use",
       subtitle:
-        "Every SLIM PLAY screen is meant to get out of the way — you open it, find what you want to watch, and that's it.",
+        "Every AZONIX PLAY screen is meant to get out of the way — you open it, find what you want to watch, and that's it.",
       items: [
         {
           id: "live",
@@ -1076,19 +1076,19 @@ export const dictionaries: Record<Locale, Dictionary> = {
       items: [
         {
           id: "content",
-          question: "Does SLIM PLAY provide channels, movies, or content lists?",
+          question: "Does AZONIX PLAY provide channels, movies, or content lists?",
           answer:
-            "No. SLIM PLAY is strictly a neutral media player. We do not host, sell, provide, or distribute any kind of content, channel, or list. The user is fully responsible for adding their own playlist.",
+            "No. AZONIX PLAY is strictly a neutral media player. We do not host, sell, provide, or distribute any kind of content, channel, or list. The user is fully responsible for adding their own playlist.",
         },
         {
           id: "login",
           question: "How do I get into the app?",
           answer:
-            "When you open SLIM PLAY on your device, it shows the MAC address of your TV or device. Open the Activation or List Upload page on our site, enter your MAC, and link your M3U or Xtream credentials.",
+            "When you open AZONIX PLAY on your device, it shows the MAC address of your TV or device. Open the Activation or List Upload page on our site, enter your MAC, and link your M3U or Xtream credentials.",
         },
         {
           id: "devices",
-          question: "Which devices does SLIM PLAY work on?",
+          question: "Which devices does AZONIX PLAY work on?",
           answer:
             "The app is compatible with Android devices (Smart TVs, TV Boxes, Fire TV Stick, phones, and tablets). It will soon be available for Samsung (Tizen) and LG (webOS) Smart TVs as well.",
         },
@@ -1096,11 +1096,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
           id: "playlist",
           question: "Can I use my own M3U or Xtream list?",
           answer:
-            "Yes. SLIM PLAY supports both M3U URLs and Xtream API connection details (username, password, and server URL).",
+            "Yes. AZONIX PLAY supports both M3U URLs and Xtream API connection details (username, password, and server URL).",
         },
         {
           id: "reseller",
-          question: "Does SLIM PLAY have a reseller system?",
+          question: "Does AZONIX PLAY have a reseller system?",
           answer:
             "Yes. We offer a partner and reseller panel with a credit system for managing and activating third-party devices.",
         },
@@ -1112,11 +1112,11 @@ export const dictionaries: Record<Locale, Dictionary> = {
       confirm: "Got it, continue",
       close: "Close notice",
       summary:
-        "In short: SLIM PLAY is like a stereo. It plays the music — but you choose and supply the music.",
+        "In short: AZONIX PLAY is like a stereo. It plays the music — but you choose and supply the music.",
       blocks: [
         {
           id: "is",
-          title: "What SLIM PLAY is",
+          title: "What AZONIX PLAY is",
           items: [
             "**A player.** An app that plays the list **you already have**.",
             "It works on Android, TV Box, phone, computer, and on LG, Roku, and Samsung TVs.",
@@ -1126,7 +1126,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
         {
           id: "isNot",
-          title: "What SLIM PLAY is not",
+          title: "What AZONIX PLAY is not",
           items: [
             "**We do not provide a channel list**, movies, series, or any content.",
             "**We do not sell a server subscription** or access to programming.",
@@ -1139,9 +1139,9 @@ export const dictionaries: Record<Locale, Dictionary> = {
           title: "How it works in practice",
           items: [
             "You already have a list (M3U or Xtream) with **your provider**.",
-            "You install SLIM PLAY on your device.",
+            "You install AZONIX PLAY on your device.",
             "You enter **your** list details inside the app.",
-            "Done: the content shown is your provider's, organized by SLIM PLAY.",
+            "Done: the content shown is your provider's, organized by AZONIX PLAY.",
           ],
         },
       ],
@@ -1172,7 +1172,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       linksTitle: "Quick links",
       contactTitle: "Contact",
       legal:
-        "Slim Play © 2026. All rights reserved. The app is only a media player and does not include any preloaded multimedia content.",
+        "Azonix Play © 2026. All rights reserved. The app is only a media player and does not include any preloaded multimedia content.",
     },
     cookieNotice: {
       text: "We only store what the site needs for language, your session, and remembering that you saw this notice. There are no advertising or analytics cookies.",
@@ -1187,7 +1187,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         lead: "The annual activation costs R$ 12.00 and unlocks the player for 1 year. Payment is Pix only, using the device MAC. No content or playlist is included.",
         points: [
           "Enter only the MAC address shown in the app.",
-          "The R$ 12.00 Pix unlocks Slim Play for 1 year.",
+          "The R$ 12.00 Pix unlocks Azonix Play for 1 year.",
           "The license does not include channels, movies, or series.",
         ],
         action: { href: "/upload", label: "Upload list" },
@@ -1195,7 +1195,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       upload: {
         kicker: "List Upload",
         title: "Upload your list",
-        lead: "Slim Play plays the list you add. We do not host, sell, or provide channel playlists.",
+        lead: "Azonix Play plays the list you add. We do not host, sell, or provide channel playlists.",
         points: [
           "Upload only lists you have the right to play.",
           "The player does not ship with preloaded media.",
@@ -1206,7 +1206,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       reseller: {
         kicker: "Reseller",
         title: "License resale",
-        lead: "This area is for people who distribute the Slim Play license. Resale covers the app, never content or playlists.",
+        lead: "This area is for people who distribute the Azonix Play license. Resale covers the app, never content or playlists.",
         points: [
           "Each code activates the player on one device.",
           "Sales material must keep the neutral-player notice.",
@@ -1216,14 +1216,14 @@ export const dictionaries: Record<Locale, Dictionary> = {
       terms: {
         kicker: "Terms of Use",
         title: "Terms of Use",
-        lead: "These terms cover the Slim Play site and app. Slim Play is a media player. It is not a channel, movie, or playlist service.",
+        lead: "These terms cover the Azonix Play site and app. Azonix Play is a media player. It is not a channel, movie, or playlist service.",
         updated: "Effective: October 26, 2026.",
         points: [],
         sections: [
           {
             title: "The service",
             paragraphs: [
-              "Slim Play plays lists and files you add yourself, in formats such as M3U or Xtream.",
+              "Azonix Play plays lists and files you add yourself, in formats such as M3U or Xtream.",
               "The site presents the player, license activation, your list upload, and the license reseller panel.",
             ],
           },
@@ -1261,7 +1261,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
             paragraphs: [
               "Upload only lists and addresses you have the right to play.",
               "M3U addresses and Xtream credentials are stored so the player can open the list you added. While signed in, you can edit or delete your lists.",
-              "Slim Play does not control third-party servers. If an address stops working, support covers the player, not your provider's content.",
+              "Azonix Play does not control third-party servers. If an address stops working, support covers the player, not your provider's content.",
             ],
           },
           {
@@ -1269,14 +1269,14 @@ export const dictionaries: Record<Locale, Dictionary> = {
             paragraphs: [
               "The reseller panel distributes app licenses, never content or playlists.",
               "Each credit activates one MAC for 1 year. The account starts with no credits.",
-              "Sales material must make clear that Slim Play is a neutral player, with no catalog included.",
+              "Sales material must make clear that Azonix Play is a neutral player, with no catalog included.",
               "The reseller is responsible for the data they enter and for use of their account.",
             ],
           },
           {
             title: "Acceptable use",
             paragraphs: [
-              "You may not attack the service, bypass the license, or present Slim Play as a content provider.",
+              "You may not attack the service, bypass the license, or present Azonix Play as a content provider.",
               "The license or reseller account may end in cases of abusive use of the app or of these terms.",
               "A notice about misuse of the app can be sent to the support email. We do not treat a third-party catalog as our own.",
             ],
@@ -1285,7 +1285,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
             title: "Liability, law, and contact",
             paragraphs: [
               "The player plays what you add. We do not guarantee the availability, quality, or legality of third-party lists and servers.",
-              "To the extent Brazilian law allows, Slim Play's liability is limited to the app license.",
+              "To the extent Brazilian law allows, Azonix Play's liability is limited to the app license.",
               "These terms follow the laws of Brazil. Questions and requests go to contato@slimplay.app. The date at the top is the current version.",
             ],
           },
@@ -1294,7 +1294,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       privacy: {
         kicker: "Privacy",
         title: "Privacy Policy",
-        lead: "This policy explains which data the site handles, why, and which rights you have. The controller is the party responsible for Slim Play, reached at the support email.",
+        lead: "This policy explains which data the site handles, why, and which rights you have. The controller is the party responsible for Azonix Play, reached at the support email.",
         updated: "Effective: October 26, 2026.",
         points: [],
         sections: [
@@ -1303,7 +1303,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
             paragraphs: [
               "Your language and the record that you saw the notices in this browser stay on this device only.",
               "To manage lists, we store the MAC, the device key used at login, and the list you submit: name, M3U address or code, and, for Xtream, server, username, and password. That is what lets the player open your list.",
-              "For activation, the name, email, CPF, and MAC go to the gateway to issue the charge and tie the license to the device. Slim Play does not store the CPF. We keep the payment record: MAC, plan, amount, method (Pix), status, and gateway identifiers.",
+              "For activation, the name, email, CPF, and MAC go to the gateway to issue the charge and tie the license to the device. Azonix Play does not store the CPF. We keep the payment record: MAC, plan, amount, method (Pix), status, and gateway identifiers.",
               "Reseller signup stores the name, email, phone, and the password only as a hash, plus credits and the MACs that account activates.",
               "Contact form and support email messages store the name, email, and text, and are used to answer your request.",
             ],
@@ -1356,7 +1356,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
             title: "What stays in this browser",
             paragraphs: [
               "The language you choose stays in this device's local storage, under the key slimplay-locale, until you clear the browser data.",
-              "The notice that Slim Play is a neutral player, and the record that you saw this policy, also stay in local storage so they are not shown again.",
+              "The notice that Azonix Play is a neutral player, and the record that you saw this policy, also stay in local storage so they are not shown again.",
               "After list login, a cookie named slimplay-device keeps the session for 12 hours. It is httpOnly: page JavaScript cannot read that value.",
               "After reseller login, the slimplay-reseller cookie keeps the session for 12 hours, also httpOnly.",
             ],
@@ -1381,20 +1381,20 @@ export const dictionaries: Record<Locale, Dictionary> = {
       chromecast: {
         kicker: "Chromecast",
         title: "How to use it on Chromecast",
-        lead: "Slim Play plays the list you already have. On Chromecast, use starts from the device where the app is installed.",
+        lead: "Azonix Play plays the list you already have. On Chromecast, use starts from the device where the app is installed.",
         points: [
           "The list is still yours, as M3U or Xtream.",
           "The app does not provide channels, movies, or server access.",
-          "Slim Play support covers the player, not your provider's content.",
+          "Azonix Play support covers the player, not your provider's content.",
         ],
         action: { href: "/ativacao", label: "Activate your app" },
       },
       firestick: {
         kicker: "Fire TV",
         title: "How to install on Fire TV",
-        lead: "Fire TV Stick runs Android and can run Slim Play. Installation unlocks the player, not a content list.",
+        lead: "Fire TV Stick runs Android and can run Azonix Play. Installation unlocks the player, not a content list.",
         points: [
-          "Install Slim Play on the Fire TV Stick.",
+          "Install Azonix Play on the Fire TV Stick.",
           "Activate it with the device MAC, on the activation page.",
           "Upload your own list. Nothing is preloaded.",
         ],
@@ -1405,7 +1405,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       title: "Load playlist",
       subtitle: "Choose how you want to load your playlist in the app",
       disclaimer:
-        "Slim Play only plays the list you upload. We do not host, sell, or provide playlists.",
+        "Azonix Play only plays the list you upload. We do not host, sell, or provide playlists.",
       tabs: { code: "Code", url: "URL", file: "File", xtream: "Xtream account" },
       mac: "Enter your MAC Address",
       macPlaceholder: "AA:BB:CC:DD:EE:FF",
@@ -1508,7 +1508,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       historyTitle: "Purchase history",
       emptyHistory: "No payments found for this MAC.",
       supportTitle: "Need help activating this MAC?",
-      supportLead: "Talk to the Slim Play team on Telegram.",
+      supportLead: "Talk to the Azonix Play team on Telegram.",
       attention: "Activation unlocks the app only and does not include content. Support for channels, movies, and series goes to your provider.",
       statuses: { pending: "Pending", paid: "Paid", refunded: "Refunded", cancelled: "Cancelled" },
       voucherOption: "Voucher activation",
@@ -1623,8 +1623,8 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     contact: {
       kicker: "Contact",
-      title: "Talk to Slim Play",
-      lead: "Questions about the license, the app, or the account. Slim Play does not support third-party lists, channels, or content.",
+      title: "Talk to Azonix Play",
+      lead: "Questions about the license, the app, or the account. Azonix Play does not support third-party lists, channels, or content.",
       emailLabel: "Email",
       telegramLabel: "Telegram",
       telegramText: "Open chat",
@@ -1648,7 +1648,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
     notFound: {
       title: "Page not found",
-      text: "This address is not part of the Slim Play site.",
+      text: "This address is not part of the Azonix Play site.",
       action: "Back to home",
     },
   },

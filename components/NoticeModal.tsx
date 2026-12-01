@@ -130,7 +130,7 @@ export function NoticeModal() {
           >
             <CloseIcon className="h-5 w-5" />
           </button>
-          <Logo className="mx-auto h-14 w-14" />
+          <Logo className="mx-auto h-12 w-auto" />
           <h2 id={titleId} className="mt-4 text-2xl font-semibold tracking-[-0.03em] text-white sm:text-3xl">
             {t.notice.title}
           </h2>
@@ -180,7 +180,7 @@ export function NoticeModal() {
           <button
             type="button"
             onClick={dismiss}
-            className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-accent px-6 text-[13px] font-semibold tracking-[0.08em] text-white uppercase shadow-[0_10px_30px_rgba(229,9,20,0.35)] transition-colors hover:bg-accent-bright"
+            className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-accent px-6 text-[13px] font-semibold tracking-[0.08em] text-white uppercase shadow-[0_10px_30px_rgba(31,154,40,0.35)] transition-colors hover:bg-accent-bright"
           >
             {t.notice.confirm}
           </button>

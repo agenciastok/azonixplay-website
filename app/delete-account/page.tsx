@@ -2,22 +2,22 @@ import type { Metadata } from "next";
 import { ButtonLink } from "@/components/Button";
 import { siteConfig } from "@/lib/site";
 
-const subject = "Exclusão de Conta - Slim Play";
+const subject = "Exclusão de Conta - Azonix Play";
 const description =
-  "Solicite a exclusão da conta e dos dados do Slim Play. Envie um e-mail para contato@slimplay.app com o identificador da licença. O pedido é concluído em até 7 dias úteis.";
+  "Solicite a exclusão da conta e dos dados do Azonix Play. Envie um e-mail para contato@slimplay.app com o identificador da licença. O pedido é concluído em até 7 dias úteis.";
 
 export const metadata: Metadata = {
-  title: { absolute: "Solicitação de Exclusão de Conta e Dados - Slim Play" },
+  title: { absolute: "Solicitação de Exclusão de Conta e Dados - Azonix Play" },
   description,
   robots: { index: true, follow: true },
   alternates: { canonical: "/delete-account" },
   openGraph: {
-    title: "Solicitação de Exclusão de Conta e Dados - Slim Play",
+    title: "Solicitação de Exclusão de Conta e Dados - Azonix Play",
     description,
     url: "/delete-account",
     locale: "pt_BR",
     type: "website",
-    siteName: "Slim Play",
+    siteName: "Azonix Play",
   },
 };
 
@@ -34,7 +34,7 @@ export default function DeleteAccountPage() {
       <div className="relative mx-auto max-w-3xl px-5 pt-32 pb-24 sm:px-8">
         <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent-bright">Conta</p>
         <h1 className="mt-3 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
-          Solicitação de Exclusão de Conta e Dados - Slim Play
+          Solicitação de Exclusão de Conta e Dados - Azonix Play
         </h1>
         <p className="mt-5 text-lg leading-relaxed text-soft">
           Em conformidade com as políticas de privacidade da Google Play Store e a LGPD, os usuários do aplicativo Slim

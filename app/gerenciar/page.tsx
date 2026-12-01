@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Upload de Lista",
-  description: "Adicione, altere ou exclua as listas vinculadas ao seu dispositivo Slim Play.",
+  description: "Adicione, altere ou exclua as listas vinculadas ao seu dispositivo Azonix Play.",
 };
 
 export default async function ManageListsPage() {

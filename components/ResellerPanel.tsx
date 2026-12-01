@@ -192,7 +192,7 @@ export function ResellerPanel({ initial }: { initial: ResellerDashboard }) {
     <main id="conteudo" className="fixed inset-0 z-[60] flex bg-[#101010] text-soft">
       {menu ? <button type="button" aria-label={copy.close} className="fixed inset-0 z-10 bg-black/60 md:hidden" onClick={() => setMenu(false)} /> : null}
       <aside className={`${menu ? "translate-x-0" : "-translate-x-full"} fixed inset-y-0 left-0 z-20 flex w-64 flex-col border-r border-white/10 bg-[#0c0c0c] px-4 py-5 transition-transform md:static md:translate-x-0`}>
-        <Logo className="h-12 w-12" />
+        <Logo className="h-10 w-auto" />
         <div className="mt-6 rounded-2xl border border-white/10 bg-[#161616] px-3 py-3">
           <div className="flex items-center justify-between gap-2 text-sm text-white">
             <span className="inline-flex items-center gap-2"><Icon><path d="M13 2 4 14h7l-1 8 9-12h-7z" /></Icon>{copy.credits}</span>
@@ -239,7 +239,7 @@ export function ResellerPanel({ initial }: { initial: ResellerDashboard }) {
 
         {view === "dashboard" ? (
           <div className="mt-6">
-            <article className="rounded-2xl border border-accent/40 bg-gradient-to-r from-[#3a1014] to-[#161616] px-6 py-10 text-center">
+            <article className="rounded-2xl border border-accent/40 bg-gradient-to-r from-[#0e3a14] to-[#161616] px-6 py-10 text-center">
               <p className="text-sm text-soft">{copy.total}</p>
               <p className="mt-2 text-5xl font-semibold text-white">{dash.total}</p>
             </article>

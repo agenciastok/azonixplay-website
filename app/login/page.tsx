@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Entrar",
-  description: "Entre com o MAC e a chave do dispositivo para gerenciar as listas do Slim Play.",
+  description: "Entre com o MAC e a chave do dispositivo para gerenciar as listas do Azonix Play.",
 };
 
 export default async function LoginPage() {

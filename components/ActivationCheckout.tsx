@@ -197,7 +197,7 @@ export function ActivationCheckout() {
           <p role="status" className="mt-8 rounded-2xl border border-white/10 bg-card px-5 py-4 text-soft">{copy.paid}</p>
         ) : charge ? (
           <section className="mx-auto mt-8 max-w-md rounded-3xl border border-white/10 bg-[#101010] px-5 py-8 text-center shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] sm:px-8">
-            <Logo className="mx-auto h-16 w-16" />
+            <Logo className="mx-auto h-14 w-auto" />
             <h2 className="mt-4 text-2xl font-semibold text-white">{copy.payTitle}</h2>
             <p className="mt-3 text-4xl font-semibold text-white">{money(charge.amountCents || price, locale)}</p>
             {countdown ? <p className="mt-2 text-sm text-soft">{copy.expires.replace("{time}", countdown)}</p> : null}
@@ -302,7 +302,7 @@ export function ActivationCheckout() {
             <button
               type="submit"
               disabled={method === "pix" ? !ready || saving || !token : saving || !token || voucher.length !== 6}
-              className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-accent px-6 py-3 text-[13px] font-semibold uppercase tracking-[0.14em] text-white shadow-[0_10px_30px_rgba(229,9,20,0.35)] hover:bg-accent-bright disabled:cursor-not-allowed disabled:opacity-60"
+              className="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-accent px-6 py-3 text-[13px] font-semibold uppercase tracking-[0.14em] text-white shadow-[0_10px_30px_rgba(31,154,40,0.35)] hover:bg-accent-bright disabled:cursor-not-allowed disabled:opacity-60"
             >
               {method === "voucher" ? (saving ? copy.voucherWorking : copy.voucherAction) : saving ? copy.paying : copy.pay}
             </button>

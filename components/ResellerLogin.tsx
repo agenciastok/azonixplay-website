@@ -71,7 +71,7 @@ export function ResellerLogin() {
   return (
     <main id="conteudo" className="fixed inset-0 z-[60] overflow-y-auto bg-[#101010] px-5 py-10">
       <form onSubmit={onSubmit} className="mx-auto w-full max-w-md rounded-3xl border border-white/10 bg-[#161616] p-6 sm:p-8">
-        <Logo className="mx-auto h-14 w-14" />
+        <Logo className="mx-auto h-12 w-auto" />
         <h1 className="mt-5 text-center text-3xl font-semibold text-white">{signup ? copy.signupTitle : copy.loginTitle}</h1>
         <p className="mt-2 text-center text-sm text-muted">{signup ? copy.signupSubtitle : copy.loginSubtitle}</p>
         {signup ? (

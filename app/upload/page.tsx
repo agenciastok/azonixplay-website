@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Upload de Lista",
   description:
-    "Carregue a sua lista pessoal no Slim Play. O player não hospeda, não vende e não fornece playlists.",
+    "Carregue a sua lista pessoal no Azonix Play. O player não hospeda, não vende e não fornece playlists.",
 };
 
 export default async function UploadPage() {
