@@ -289,12 +289,11 @@ function KindTabs({
   labels: { code: string; url: string; xtream: string };
 }) {
   const tabs: Array<{ id: Kind; label: string }> = [
-    { id: "code", label: labels.code },
     { id: "url", label: labels.url },
     { id: "xtream", label: labels.xtream },
   ];
   return (
-    <div className="mt-4 grid grid-cols-3 gap-2" role="tablist">
+    <div className="mt-4 grid grid-cols-2 gap-2" role="tablist">
       {tabs.map((tab) => (
         <button
           key={tab.id}
